@@ -1,0 +1,238 @@
+:root {
+  --black: #0f0f10;
+  --charcoal: #1a1a1c;
+  --soft-black: #222326;
+  --white: #ffffff;
+  --off-white: #f4f4f4;
+  --gray: #d9d9d9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--off-white);
+  background-color: var(--black);
+  line-height: 1.55;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.kicker {
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--gray);
+  margin-bottom: 0.65rem;
+}
+
+.hero {
+  min-height: 92vh;
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(15, 15, 16, 0.88) 0%,
+      rgba(15, 15, 16, 0.35) 45%,
+      rgba(15, 15, 16, 0.88) 100%
+    ),
+    url("https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 0;
+}
+
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 1.35rem;
+  color: var(--white);
+}
+
+.nav-link {
+  color: var(--off-white);
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  padding: 0.45rem 0.9rem;
+  border-radius: 100px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-link:hover {
+  background-color: var(--white);
+  color: var(--black);
+}
+
+.hero-content {
+  margin: auto auto 6rem;
+  max-width: 620px;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  color: #ececec;
+  font-size: 1.02rem;
+  margin-bottom: 1.65rem;
+}
+
+.btn-primary {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--white);
+  color: var(--black);
+  font-weight: 600;
+  padding: 0.8rem 1.45rem;
+  border-radius: 100px;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-color: var(--off-white);
+}
+
+.menu-gallery {
+  background: linear-gradient(180deg, #141416 0%, #0f0f10 100%);
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-heading h3 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.platos-swiper {
+  padding: 0.75rem 0 3rem;
+}
+
+.card {
+  background-color: var(--charcoal);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem 1rem 1.1rem;
+}
+
+.card h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  color: var(--white);
+}
+
+.card p {
+  color: #d0d0d0;
+  font-size: 0.92rem;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--white);
+}
+
+.swiper-pagination-bullet {
+  background-color: #868686;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--white);
+}
+
+.contact {
+  background-color: var(--soft-black);
+  text-align: center;
+}
+
+.contact-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  margin-bottom: 0.7rem;
+}
+
+.contact-content p {
+  color: #d2d2d2;
+  margin-bottom: 1.45rem;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #111111;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 0.85rem 1.5rem;
+  border-radius: 100px;
+  font-weight: 600;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #000000;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 85vh;
+  }
+
+  .nav {
+    padding-top: 1rem;
+  }
+
+  .hero-content {
+    margin: auto auto 4.5rem;
+  }
+
+  .card img {
+    height: 240px;
+  }
+}
